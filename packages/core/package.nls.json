@@ -404,7 +404,7 @@
     "AWS.amazonq.featureDev.pillText.acceptForProject": "Yes, use my devfile for this project",
     "AWS.amazonq.featureDev.pillText.declineForProject": "No, thanks",
     "AWS.amazonq.featureDev.answer.generateSuggestion": "Would you like to generate a suggestion for this? You’ll review a file diff before inserting into your project.",
-    "AWS.amazonq.featureDev.answer.qGeneratedCode": "The Amazon Q Developer Agent for software development has generated code for you to review",
+    "AWS.amazonq.featureDev.answer.qGeneratedCode": "The Amazon Q Developer Agent for software development (deprecated) has generated code for you to review",
     "AWS.amazonq.featureDev.answer.howCodeCanBeImproved": "How can I improve the code for your use case?",
     "AWS.amazonq.featureDev.answer.updateCode": "Okay, I updated your code files. Would you like to work on another task?",
     "AWS.amazonq.featureDev.answer.sessionClosed": "Okay, I've ended this chat session. You can open a new tab to chat or start another workflow.",

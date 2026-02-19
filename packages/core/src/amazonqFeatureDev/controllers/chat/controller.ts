@@ -94,6 +94,7 @@ type StoreMessageIdMessage = {
     messageId: string
 }
 
+/** @deprecated Feature dev (/dev) is deprecated. */
 export class FeatureDevController {
     private readonly scheme: string = featureDevScheme
     private readonly messenger: Messenger

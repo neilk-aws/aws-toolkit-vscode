@@ -20,6 +20,7 @@ import { debounce } from 'lodash'
 import { Messenger } from '../amazonq/commons/connector/baseMessenger'
 import { AppToWebViewMessageDispatcher } from '../amazonq/commons/connector/connectorMessages'
 
+/** @deprecated Feature dev (/dev) is deprecated. */
 export function init(appContext: AmazonQAppInitContext) {
     const featureDevChatControllerEventEmitters: ChatControllerEventEmitters = {
         processHumanChatMessage: new vscode.EventEmitter<any>(),
