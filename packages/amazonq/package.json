@@ -130,7 +130,9 @@
                 "amazonQ.allowFeatureDevelopmentToRunCodeAndTests": {
                     "markdownDescription": "%AWS.configuration.description.featureDevelopment.allowRunningCodeAndTests%",
                     "type": "object",
-                    "default": {}
+                    "default": {},
+                    "deprecationMessage": "This setting is deprecated as /dev (feature development) is deprecated.",
+                    "markdownDeprecationMessage": "This setting is deprecated as /dev (feature development) is deprecated."
                 },
                 "amazonQ.importRecommendationForInlineCodeSuggestions": {
                     "type": "boolean",

@@ -67,6 +67,7 @@ export async function activate(context: ExtensionContext) {
 
 function registerApps(appInitContext: amazonq.AmazonQAppInitContext, context: ExtensionContext) {
     amazonq.cwChatAppInit(appInitContext)
+    // @deprecated - feature dev (/dev) is deprecated
     amazonq.featureDevChatAppInit(appInitContext)
     amazonq.gumbyChatAppInit(appInitContext)
     amazonq.testChatAppInit(appInitContext)

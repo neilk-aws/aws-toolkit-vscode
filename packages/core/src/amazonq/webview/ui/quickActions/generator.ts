@@ -50,7 +50,7 @@ export class QuickActionGenerator {
                                   command: '/dev',
                                   icon: MynahIcons.CODE_BLOCK,
                                   placeholder: 'Describe your task or issue in as much detail as possible',
-                                  description: 'Generate code to make a change in your project',
+                                  description: 'Generate code to make a change in your project (deprecated)',
                               },
                           ]
                         : []),

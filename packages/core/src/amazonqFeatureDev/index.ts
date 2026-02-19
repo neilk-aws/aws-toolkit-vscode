@@ -3,6 +3,8 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+/** @deprecated The entire amazonqFeatureDev module is deprecated. /dev is deprecated. */
+
 export * from './userFacingText'
 export * from './errors'
 export * from './session/sessionState'

@@ -33,8 +33,8 @@ export const agentWalkthroughDataModel: MynahUIDataModel = {
             type: ChatItemType.ANSWER,
             snapToTop: true,
             hoverEffect: true,
-            body: `### Feature development
-Implement features or make changes across your workspace, all from a single prompt.
+            body: `### Feature development (deprecated)
+**/dev is deprecated.** Implement features or make changes across your workspace, all from a single prompt.
 `,
             icon: MynahIcons.CODE_BLOCK,
             footer: {
@@ -61,7 +61,7 @@ Implement features or make changes across your workspace, all from a single prom
                     fillState: 'hover',
                     icon: MynahIcons.RIGHT_OPEN,
                     id: 'quick-start-featuredev',
-                    text: `Quick start with **/dev**`,
+                    text: `Quick start with **/dev** (deprecated)`,
                 },
             ],
         },

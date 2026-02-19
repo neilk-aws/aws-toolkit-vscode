@@ -60,7 +60,7 @@ export const helpMessage = `I'm Amazon Q, a generative AI assistant. Learn more 
 \n\n- Explain the <selected code> and ask clarifying questions about it.
 \n\n- What is the syntax of declaring a variable in TypeScript?
 \n\n### Special Commands
-\n\n- /dev - Get code suggestions across files in your current project. Provide a brief prompt, such as "Implement a GET API."
+\n\n- /dev - (Deprecated) Get code suggestions across files in your current project. Provide a brief prompt, such as "Implement a GET API."
 \n\n- /doc - Create and update documentation for your repository.
 \n\n- /review - Discover and address security and code quality issues.
 \n\n- /test - Generate unit tests for a file.

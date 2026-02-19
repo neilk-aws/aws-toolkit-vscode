@@ -247,11 +247,12 @@ export class QuickActionHandler {
                     this.mynahUI.addChatItem(tabId, {
                         type: ChatItemType.ANSWER,
                         informationCard: {
-                            title: 'Feature development',
-                            description: 'Amazon Q Developer Agent for Software Development',
+                            title: 'Feature development (deprecated)',
+                            description: 'Amazon Q Developer Agent for Software Development (deprecated)',
                             icon: MynahIcons.BUG,
                             content: {
                                 body: [
+                                    '**Note: /dev is deprecated. Consider using inline chat or the chat panel instead.**',
                                     'After you provide a task, I will:',
                                     '1. Generate code based on your description and the code in your workspace',
                                     '2. Provide a list of suggestions for you to review and add to your workspace',
