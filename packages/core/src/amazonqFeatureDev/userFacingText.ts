@@ -7,7 +7,7 @@ import { manageAccessGuideURL } from '../amazonq/webview/ui/texts/constants'
 import { userGuideURL } from '../amazonq/webview/ui/texts/constants'
 import { featureName } from './constants'
 
-export const examples = `
+export const examples = `**Note: /dev is deprecated.**
 You can use /dev to:
 - Add a new feature or logic
 - Write tests

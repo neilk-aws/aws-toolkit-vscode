@@ -36,9 +36,11 @@ export const TabTypeDataMap: Record<Exclude<TabType, 'agentWalkthrough' | 'welco
     unknown: commonTabData,
     cwc: commonTabData,
     featuredev: {
-        title: 'Q - Dev',
+        title: 'Q - Dev (deprecated)',
         placeholder: 'Describe your task or issue in as much detail as possible',
-        welcome: `I can generate code to accomplish a task or resolve an issue. 
+        welcome: `> **Note: /dev is deprecated. Use inline chat or the chat panel instead.**
+
+I can generate code to accomplish a task or resolve an issue. 
 
 After you provide a description, I will: 
 1. Generate code based on your description and the code in your workspace
